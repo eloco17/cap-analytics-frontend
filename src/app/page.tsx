@@ -273,7 +273,7 @@ export default function Home() {
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Ready to Build Something Amazing?</h2>
             <p className="text-lg text-gray-600">
-              Stop dreaming about what could be. Let's build it together. From restaurant reservations to sports betting algorithms - 
+              Stop dreaming about what could be. Let&apos;s build it together. From restaurant reservations to sports betting algorithms - 
               your next big idea is just a conversation away.
             </p>
           </div>
