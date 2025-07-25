@@ -134,7 +134,7 @@ export default function Home() {
               <span className="text-blue-600"> for Every Industry</span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-              Whether you need custom software built to make restaurant reservations or predictive modeling for sports betting picks and consulting - this is your place! We turn your ideas into powerful, profitable solutions.
+              Whether you need custom software built to make restaurant reservations or AI-driven predictive modeling for sports betting picks and consulting - this is your place! We turn your ideas into powerful, profitable solutions powered by machine learning and advanced analytics.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button 
@@ -208,9 +208,9 @@ export default function Home() {
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">About CapAnalytics</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              We specialize in data analytics and automation solutions, with deep expertise in sports analytics 
-              and betting software. Our tools and platforms help organizations across all industries make 
-              data-driven decisions and streamline operations.
+              We specialize in AI-powered data analytics and automation solutions, with deep expertise in sports analytics 
+              and betting software. Our machine learning tools and platforms help organizations across all industries make 
+              data-driven decisions and streamline operations with cutting-edge technology.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
@@ -221,7 +221,7 @@ export default function Home() {
                 </svg>
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Data Analytics</h3>
-              <p className="text-gray-600">Advanced statistical models and predictive analytics for any industry or domain.</p>
+              <p className="text-gray-600">AI-powered statistical models and predictive analytics for any industry or domain, leveraging machine learning algorithms.</p>
             </div>
             <div className="text-center p-6">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -251,8 +251,8 @@ export default function Home() {
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">We Build Solutions That Drive Results</h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              From restaurant reservation systems to sports betting algorithms - if you can dream it, we can build it. 
-              Custom software that actually works and makes you money.
+              From restaurant reservation systems to AI-powered sports betting algorithms - if you can dream it, we can build it. 
+              Custom software that actually works and makes you money, powered by machine learning and advanced analytics.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -263,7 +263,7 @@ export default function Home() {
                 </svg>
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Sports Betting & Analytics</h3>
-              <p className="text-gray-600">Predictive models that actually win. From daily picks to full consulting services - we help you beat the odds.</p>
+              <p className="text-gray-600">AI-powered predictive models that actually win. From machine learning algorithms to neural networks - we help you beat the odds with cutting-edge technology.</p>
             </div>
             
             <div className="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">

@@ -72,8 +72,8 @@ export default function SportsBetting() {
               <span className="text-blue-600"> Department</span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-              Meet the masterminds behind our winning predictive models and sports analytics platform. 
-              From machine learning algorithms to sharp soccer insights, we&apos;re revolutionizing how the world approaches sports betting.
+              Meet the masterminds behind our AI-powered winning predictive models and sports analytics platform. 
+              From deep learning algorithms to neural networks and sharp soccer insights, we&apos;re revolutionizing how the world approaches sports betting with cutting-edge artificial intelligence.
             </p>
           </div>
         </div>
@@ -133,20 +133,21 @@ export default function SportsBetting() {
                 <div className="space-y-4 text-gray-600">
                   <p>
                     Eric Loconto brings over 5+ years of experience in the sports betting and analytics industry, 
-                    with a Master&apos;s degree from Columbia University in Data Science, specializing in sports analytics.
+                    with a Master&apos;s degree from Columbia University in Data Science, specializing in sports analytics and machine learning.
                   </p>
                   <p>
-                    As the mastermind coder behind our machine learning models and specialized automation tools, 
-                    Eric has developed cutting-edge predictive algorithms that consistently outperform the market.
+                    As the mastermind coder behind our AI-powered machine learning models and specialized automation tools, 
+                    Eric has developed cutting-edge neural networks and predictive algorithms that consistently outperform the market using deep learning techniques.
                   </p>
                   <p>
                     His expertise spans the core three American sports - American Football, Baseball, and Basketball - 
-                    where he has built sophisticated models that analyze player performance, team dynamics, and market inefficiencies.
+                    where he has built sophisticated AI models that analyze player performance, team dynamics, and market inefficiencies using advanced machine learning algorithms.
                   </p>
                   <div className="bg-blue-50 p-4 rounded-lg">
                     <h4 className="font-semibold text-gray-900 mb-2">Specialties:</h4>
                     <ul className="text-sm space-y-1">
-                      <li>• Machine Learning Model Development</li>
+                      <li>• AI & Machine Learning Model Development</li>
+                      <li>• Neural Networks & Deep Learning</li>
                       <li>• Predictive Analytics for American Sports</li>
                       <li>• Automation & Algorithm Development</li>
                       <li>• Data Science & Statistical Modeling</li>
@@ -228,7 +229,7 @@ export default function SportsBetting() {
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">What We Deliver</h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              From daily picks to comprehensive consulting services, our team delivers results that speak for themselves
+              From AI-powered daily picks to comprehensive consulting services, our team delivers results that speak for themselves using cutting-edge machine learning technology.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
@@ -239,7 +240,7 @@ export default function SportsBetting() {
                 </svg>
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Daily Picks</h3>
-              <p className="text-gray-600">Consistent, data-driven picks across all major sports with proven track records.</p>
+              <p className="text-gray-600">AI-powered, data-driven picks across all major sports with proven track records using machine learning algorithms.</p>
             </div>
             <div className="text-center p-6">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -248,7 +249,7 @@ export default function SportsBetting() {
                 </svg>
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Consulting Services</h3>
-              <p className="text-gray-600">Expert guidance for sportsbooks, teams, and individual bettors looking to optimize their strategies.</p>
+              <p className="text-gray-600">Expert guidance for sportsbooks, teams, and individual bettors looking to optimize their strategies with AI-powered insights.</p>
             </div>
             <div className="text-center p-6">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -257,7 +258,7 @@ export default function SportsBetting() {
                 </svg>
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Custom Models</h3>
-              <p className="text-gray-600">Bespoke machine learning models tailored to your specific sports and betting strategies.</p>
+              <p className="text-gray-600">Bespoke AI and machine learning models tailored to your specific sports and betting strategies using neural networks.</p>
             </div>
           </div>
         </div>
