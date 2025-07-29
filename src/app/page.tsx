@@ -36,19 +36,19 @@ export default function Home() {
           <div className="flex justify-between items-center h-16">
             <div className="flex-shrink-0">
               <div className="flex items-center space-x-3">
-                <Image
+        <Image
                   src="/logo.png"
                   alt="CapAnalytics Logo"
                   width={40}
                   height={40}
                   className="h-10 w-auto"
-                  priority
-                />
+          priority
+        />
                 <h1 className="text-2xl font-bold text-gray-900 flex items-center">
-                  <Image
+            <Image
                     src="/logo-parts/C_only.png"
                     alt="C"
-                    width={20}
+              width={20}
                     height={32}
                     className="h-8 w-auto"
                   />

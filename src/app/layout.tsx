@@ -8,9 +8,17 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Your Business Name - Professional Solutions",
-  description: "We provide innovative solutions to help your business grow. Expert consulting, development, and strategic planning services.",
-  keywords: "business, consulting, solutions, professional services",
+  title: "CapAnalytics - Sports Analytics & Business Automation",
+  description: "Advanced sports analytics, betting software, and business automation solutions. AI-powered tools for sports professionals and businesses across all industries.",
+  keywords: "sports analytics, betting software, business automation, custom software, AI, machine learning, data analytics",
+  icons: {
+    icon: [
+      { url: '/logo.png', sizes: '32x32', type: 'image/png' },
+      { url: '/logo.png', sizes: '16x16', type: 'image/png' },
+    ],
+    shortcut: '/logo.png',
+    apple: '/logo.png',
+  },
 };
 
 export default function RootLayout({
@@ -20,6 +28,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
+      <head>
+        <link rel="icon" type="image/png" sizes="32x32" href="/logo.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/logo.png" />
+        <link rel="shortcut icon" href="/logo.png" />
+        <link rel="apple-touch-icon" href="/logo.png" />
+        <meta name="theme-color" content="#2563eb" />
+      </head>
       <body className={`${inter.variable} font-sans antialiased`}>
         {children}
       </body>
